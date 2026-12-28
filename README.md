@@ -1,4 +1,4 @@
-# Implicit and Explicit Aspect-Based Sentiment Analysis of Noisy Drug Reviews Using QLoRA Instruction-Tuned Qwen2.5
+# Low-Resource Aspect-Based Sentiment Analysis on Noisy Drug Reviews via Instruction-Tuned LLMs
 
 A parameter-efficient, instruction-tuned **Qwen2.5-7B-Instruct + 4-bit QLoRA** framework for extracting **both implicit and explicit medical aspects** and their sentiment polarity from **noisy patient drug reviews** — trained on only **120 noisy reviews** and runnable completely on a **free Kaggle GPU (T4 16GB)**.
 
@@ -106,6 +106,7 @@ All models below were trained on the **exact same `train_en_120.csv` (120 noisy 
 ```text
 research project/
 ├── README.md                                  # Project documentation & results (this file)
+├── Low_Resource_ABSA_Noisy_Drug_Reviews.pptx  # Project presentation (slides)
 ├── absa drug reviews .pdf                     # Base reference paper (SEM-EABSA, 2026)
 ├── data/
 │   ├── drug_reviews_en_150.csv                # Full 150 annotated noisy DrugRev reviews
